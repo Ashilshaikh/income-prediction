@@ -1,6 +1,10 @@
 import streamlit as st
 import pandas as pd
 import joblib
+import sklearn
+
+st.set_page_config(page_title="Income Estimate", page_icon="💼", layout="wide")
+print(f"Income model runtime: scikit-learn {sklearn.__version__}", flush=True)
 
 # -------------------------------
 # Load Saved Files
@@ -13,7 +17,6 @@ expected_columns = joblib.load('income_columns.pkl')
 # App Title
 # -------------------------------
 
-st.set_page_config(page_title="Income Estimate", page_icon="💼", layout="wide")
 st.markdown("""<style>
 .block-container{max-width:1050px;padding-top:2rem;padding-bottom:3rem}
 [data-testid="stAppViewContainer"]{background:radial-gradient(ellipse at 10% 0%,rgba(20,184,166,.12),transparent 38%)}
