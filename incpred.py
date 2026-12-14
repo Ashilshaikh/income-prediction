@@ -21,10 +21,9 @@ st.markdown("""<style>
 .hero{border:1px solid rgba(20,184,166,.23);border-radius:20px;padding:24px 28px;background:linear-gradient(120deg,rgba(20,184,166,.12),transparent);margin:10px 0 20px}
 [data-testid="stButton"] button{border-radius:12px;min-height:3rem;font-weight:700}
 </style>""",unsafe_allow_html=True)
-st.markdown('<div class="eyebrow">INCOME ESTIMATE · EDUCATIONAL TOOL</div><div class="hero">',unsafe_allow_html=True)
+st.markdown('<div class="eyebrow">INCOME ESTIMATE · EDUCATIONAL TOOL</div>',unsafe_allow_html=True)
 st.title("Explore an income estimate")
 st.markdown("Share a few details to see how the model classifies the profile.",unsafe_allow_html=True)
-st.markdown("</div>",unsafe_allow_html=True)
 st.caption("A machine learning estimate based on the information entered. It is not a guarantee of actual income.")
 
 # -------------------------------
